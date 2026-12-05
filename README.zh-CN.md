@@ -1,8 +1,15 @@
+<div align="center">
+<a name="readme-top"></a>
+
+<img src="https://github.com/lobehub/local-replica/raw/main/.github/assets/logo.svg" width="112" alt="local-replica" />
+
 # local-replica
+
+**Linear 般的 local-first 体验，但不用重写后端，也不用引入一套同步引擎。**
 
 [English](./README.md) · **简体中文**
 
-**Linear 般的 local-first 体验，但不用重写后端，也不用引入一套同步引擎。**
+</div>
 
 你的 API、请求层和 store 都保持原样。local-replica 在本地保存一份服务端最近一次返回的副本：每个列表和详情页首帧就有数据，写操作即时生效，服务端在后台静默校准。
 
