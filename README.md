@@ -1,8 +1,15 @@
+<div align="center">
+<a name="readme-top"></a>
+
+<img src="https://github.com/lobehub/local-replica/raw/main/.github/assets/logo.svg" width="112" alt="local-replica" />
+
 # local-replica
+
+**A Linear-like, local-first feel, without rewriting your backend or adopting a sync engine.**
 
 **English** · [简体中文](./README.zh-CN.md)
 
-**A Linear-like, local-first feel, without rewriting your backend or adopting a sync engine.**
+</div>
 
 Keep your APIs, your fetcher and your store. local-replica keeps a local replica of what the server last returned, so every list and detail paints on the first frame, writes land instantly, and the server reconciles quietly in the background.
 
